@@ -3,12 +3,14 @@ class Solution {
         if(k==1) return 1;
         int ul = (int)Math.sqrt(n);//upperLimit
         int[] factors=new int[2*ul];
-        int lfi=0,hfi=2*ul-1;
+        int lfi=0,hfi=2*ul-1,ktmp=k;
         for(int i=1;i<ul;i++){
             if(n%i==0){
                // System.out.println("before n%i"+Arrays.toString(factors));
                 factors[lfi++]=i;
                 factors[hfi--]=n/i;
+                if(--ktmp==0) return i;
+
                // System.out.println("ftr n%i"+Arrays.toString(factors));
                 
             }
