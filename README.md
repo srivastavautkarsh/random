@@ -5,12 +5,26 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/srivastavautkarsh/random/tree/master/1492-the-kth-factor-of-n) |
+| [2523-closest-prime-numbers-in-range](https://github.com/srivastavautkarsh/random/tree/master/2523-closest-prime-numbers-in-range) |
 ## Number Theory
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/srivastavautkarsh/random/tree/master/1492-the-kth-factor-of-n) |
+| [2523-closest-prime-numbers-in-range](https://github.com/srivastavautkarsh/random/tree/master/2523-closest-prime-numbers-in-range) |
 ## Prime Factorization
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/srivastavautkarsh/random/tree/master/1492-the-kth-factor-of-n) |
+## Primality Test
+|  |
+| ------- |
+| [2523-closest-prime-numbers-in-range](https://github.com/srivastavautkarsh/random/tree/master/2523-closest-prime-numbers-in-range) |
+## Sieve Theory
+|  |
+| ------- |
+| [2523-closest-prime-numbers-in-range](https://github.com/srivastavautkarsh/random/tree/master/2523-closest-prime-numbers-in-range) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [2523-closest-prime-numbers-in-range](https://github.com/srivastavautkarsh/random/tree/master/2523-closest-prime-numbers-in-range) |
 <!---LeetCode Topics End-->
