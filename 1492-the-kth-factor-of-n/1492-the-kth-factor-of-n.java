@@ -8,7 +8,6 @@ class Solution {
         if (n % f == 0 && f != n / f && --k == 0) return n / f;
         return -1;
     }
-
     public int kthFactor(int n, int k) {
         this.k = k;
         return recurse(n, 1);
