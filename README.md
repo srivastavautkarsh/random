@@ -27,4 +27,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2523-closest-prime-numbers-in-range](https://github.com/srivastavautkarsh/random/tree/master/2523-closest-prime-numbers-in-range) |
+## Array
+|  |
+| ------- |
+| [0506-relative-ranks](https://github.com/srivastavautkarsh/random/tree/master/0506-relative-ranks) |
+## Sorting
+|  |
+| ------- |
+| [0506-relative-ranks](https://github.com/srivastavautkarsh/random/tree/master/0506-relative-ranks) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0506-relative-ranks](https://github.com/srivastavautkarsh/random/tree/master/0506-relative-ranks) |
 <!---LeetCode Topics End-->
