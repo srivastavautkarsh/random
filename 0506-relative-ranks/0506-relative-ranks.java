@@ -1,27 +1,22 @@
 class Solution {
     public String[] findRelativeRanks(int[] score) {
-        Map<Integer,Integer> ranks = new TreeMap<Integer,Integer>((a,b)->Integer.compare(b,a));
-        int i=0;
-        for(int sc:score) ranks.put(sc,i++);
-        int count=0;
-        String[] ans= new String[score.length];
-        for(Map.Entry<Integer,Integer>rank2i:ranks.entrySet()){
-            i=rank2i.getValue();
-            switch(count){ //++?
-                case 0:
-                ans[i]="Gold Medal";
-                break;
-                case 1:
-                ans[i]="Silver Medal";
-                break;
-                case 2:
-                ans[i]="Bronze Medal";
-                break;
-                default:
-                ans[i]=String.valueOf(count+1);
-            }
-            count++;
-        }
-        return ans;
+       int max=-1,min=Integer.MAX_VALUE;
+       for(int sc:score){
+        max=(max<sc?sc:max);
+        min=(min>sc?sc:min);
+       } 
+       int[] bucket=new int[max-min+1];
+       int i=0,count=0;
+       for(int sc:score) bucket[sc-min]=++i;
+       String[] ans=new String[score.length];
+       for(i=bucket.length-1;i>=0;i--){
+        if(bucket[i]==0) continue;
+        if(count==0) ans[bucket[i]-1]="Gold Medal";
+        else if(count==1) ans[bucket[i]-1]="Silver Medal";
+        else if(count==2) ans[bucket[i]-1]="Bronze Medal";
+        else ans[bucket[i]-1]=String.valueOf(1+count);
+        count++;
+       }
+       return ans;
     }
 }
