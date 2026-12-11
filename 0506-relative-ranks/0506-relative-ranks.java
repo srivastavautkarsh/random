@@ -2,9 +2,7 @@ class Solution {
     public String[] findRelativeRanks(int[] score) {
         Map<Integer,Integer> ranks = new TreeMap<Integer,Integer>((a,b)->Integer.compare(b,a));
         int i=0;
-        for(int sc:score){
-            ranks.put(sc,i++);
-        }
+        for(int sc:score) ranks.put(sc,i++);
         int count=0;
         String[] ans= new String[score.length];
         for(Map.Entry<Integer,Integer>rank2i:ranks.entrySet()){
