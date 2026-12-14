@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0506-relative-ranks](https://github.com/srivastavautkarsh/random/tree/master/0506-relative-ranks) |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/srivastavautkarsh/random/tree/master/2433-find-the-original-array-of-prefix-xor) |
 ## Sorting
 |  |
 | ------- |
@@ -39,4 +40,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0506-relative-ranks](https://github.com/srivastavautkarsh/random/tree/master/0506-relative-ranks) |
+## Bit Manipulation
+|  |
+| ------- |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/srivastavautkarsh/random/tree/master/2433-find-the-original-array-of-prefix-xor) |
 <!---LeetCode Topics End-->
