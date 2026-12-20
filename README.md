@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/srivastavautkarsh/random/tree/master/0506-relative-ranks) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/srivastavautkarsh/random/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2541-minimum-operations-to-make-array-equal-ii](https://github.com/srivastavautkarsh/random/tree/master/2541-minimum-operations-to-make-array-equal-ii) |
+| [3077-maximum-strength-of-k-disjoint-subarrays](https://github.com/srivastavautkarsh/random/tree/master/3077-maximum-strength-of-k-disjoint-subarrays) |
 ## Sorting
 |  |
 | ------- |
@@ -59,4 +60,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2541-minimum-operations-to-make-array-equal-ii](https://github.com/srivastavautkarsh/random/tree/master/2541-minimum-operations-to-make-array-equal-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [3077-maximum-strength-of-k-disjoint-subarrays](https://github.com/srivastavautkarsh/random/tree/master/3077-maximum-strength-of-k-disjoint-subarrays) |
+## Prefix Sum
+|  |
+| ------- |
+| [3077-maximum-strength-of-k-disjoint-subarrays](https://github.com/srivastavautkarsh/random/tree/master/3077-maximum-strength-of-k-disjoint-subarrays) |
 <!---LeetCode Topics End-->
