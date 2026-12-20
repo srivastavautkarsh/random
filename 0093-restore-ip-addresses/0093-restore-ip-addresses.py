@@ -10,7 +10,7 @@ class Solution:
                 for k in range(j+1,l):
                     third=s[j:k]
                     fourth=s[k:l]
-                    print(f"{first}.{second}.{third}.{fourth}")
+                   # print(f"{first}.{second}.{third}.{fourth}")
                     if(len(first)+len(second)+len(third)+len(fourth)!=len(s)):continue
                     if(len(first)==0 or len(first)>3 or len(second)==0 or len(second)>3 or len(third)==0 or len(third)>3 or len(fourth)==0 or len(fourth)>3) :continue
                     if(len(first)>1 and first.startswith("0")) :continue
