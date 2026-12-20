@@ -44,4 +44,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/srivastavautkarsh/random/tree/master/2433-find-the-original-array-of-prefix-xor) |
+## String
+|  |
+| ------- |
+| [0093-restore-ip-addresses](https://github.com/srivastavautkarsh/random/tree/master/0093-restore-ip-addresses) |
+## Backtracking
+|  |
+| ------- |
+| [0093-restore-ip-addresses](https://github.com/srivastavautkarsh/random/tree/master/0093-restore-ip-addresses) |
 <!---LeetCode Topics End-->
