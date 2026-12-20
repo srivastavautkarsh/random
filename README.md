@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0461-hamming-distance](https://github.com/srivastavautkarsh/random/tree/master/0461-hamming-distance) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/srivastavautkarsh/random/tree/master/2433-find-the-original-array-of-prefix-xor) |
 ## String
 |  |
