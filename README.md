@@ -51,10 +51,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/srivastavautkarsh/random/tree/master/0022-generate-parentheses) |
 | [0093-restore-ip-addresses](https://github.com/srivastavautkarsh/random/tree/master/0093-restore-ip-addresses) |
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/srivastavautkarsh/random/tree/master/0022-generate-parentheses) |
 | [0093-restore-ip-addresses](https://github.com/srivastavautkarsh/random/tree/master/0093-restore-ip-addresses) |
 ## Greedy
 |  |
@@ -63,9 +65,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/srivastavautkarsh/random/tree/master/0022-generate-parentheses) |
 | [3077-maximum-strength-of-k-disjoint-subarrays](https://github.com/srivastavautkarsh/random/tree/master/3077-maximum-strength-of-k-disjoint-subarrays) |
 ## Prefix Sum
 |  |
 | ------- |
 | [3077-maximum-strength-of-k-disjoint-subarrays](https://github.com/srivastavautkarsh/random/tree/master/3077-maximum-strength-of-k-disjoint-subarrays) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/srivastavautkarsh/random/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
