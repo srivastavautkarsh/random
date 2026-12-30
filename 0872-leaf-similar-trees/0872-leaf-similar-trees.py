@@ -12,7 +12,6 @@ class Solution:
         print(self.pattern1)
         return self.checkSameLeaf(root2) and len(self.pattern1)==0
 
-
     def getLeaf(self,  root: TreeNode):
         if(root is None): return
         if(root.left is None and root.right is None):
