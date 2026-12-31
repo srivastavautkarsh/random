@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/srivastavautkarsh/random/tree/master/0204-count-primes) |
 | [1447-simplified-fractions](https://github.com/srivastavautkarsh/random/tree/master/1447-simplified-fractions) |
 | [1492-the-kth-factor-of-n](https://github.com/srivastavautkarsh/random/tree/master/1492-the-kth-factor-of-n) |
 | [2523-closest-prime-numbers-in-range](https://github.com/srivastavautkarsh/random/tree/master/2523-closest-prime-numbers-in-range) |
@@ -11,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/srivastavautkarsh/random/tree/master/0204-count-primes) |
 | [1447-simplified-fractions](https://github.com/srivastavautkarsh/random/tree/master/1447-simplified-fractions) |
 | [1492-the-kth-factor-of-n](https://github.com/srivastavautkarsh/random/tree/master/1492-the-kth-factor-of-n) |
 | [2523-closest-prime-numbers-in-range](https://github.com/srivastavautkarsh/random/tree/master/2523-closest-prime-numbers-in-range) |
@@ -21,18 +23,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Primality Test
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/srivastavautkarsh/random/tree/master/0204-count-primes) |
 | [2523-closest-prime-numbers-in-range](https://github.com/srivastavautkarsh/random/tree/master/2523-closest-prime-numbers-in-range) |
 ## Sieve Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/srivastavautkarsh/random/tree/master/0204-count-primes) |
 | [2523-closest-prime-numbers-in-range](https://github.com/srivastavautkarsh/random/tree/master/2523-closest-prime-numbers-in-range) |
 ## Prime Number Sieve
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/srivastavautkarsh/random/tree/master/0204-count-primes) |
 | [2523-closest-prime-numbers-in-range](https://github.com/srivastavautkarsh/random/tree/master/2523-closest-prime-numbers-in-range) |
 ## Array
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/srivastavautkarsh/random/tree/master/0204-count-primes) |
 | [0506-relative-ranks](https://github.com/srivastavautkarsh/random/tree/master/0506-relative-ranks) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/srivastavautkarsh/random/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2541-minimum-operations-to-make-array-equal-ii](https://github.com/srivastavautkarsh/random/tree/master/2541-minimum-operations-to-make-array-equal-ii) |
@@ -137,4 +143,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1447-simplified-fractions](https://github.com/srivastavautkarsh/random/tree/master/1447-simplified-fractions) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/srivastavautkarsh/random/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
