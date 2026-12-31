@@ -1,4 +1,12 @@
+from math import gcd
+
+
 class Solution:
+    def simplifiedFractions(self, n: int) -> list[str]:
+        return [f"{j}/{i}" for i in range(2, n + 1) for j in range(1, i) if gcd(i, j) == 1]
+
+
+"""class Solution:
     def simplifiedFractions(self, n: int) -> list[str]:
         ans = []
         if n <= 1:
@@ -16,3 +24,4 @@ class Solution:
         if dr == 0 or nr == 0:
             return nr if nr != 0 else dr
         return self.getGCD(dr % nr, nr)
+"""
