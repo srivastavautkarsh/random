@@ -1,6 +1,6 @@
 class Solution:
     def simplifiedFractions(self, n: int) -> list[str]:
-        ans = list()
+        ans = []
         if n <= 1:
             return ans
         for dr in range(2, n + 1):
