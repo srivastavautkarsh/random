@@ -105,12 +105,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0226-invert-binary-tree](https://github.com/srivastavautkarsh/random/tree/master/0226-invert-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/srivastavautkarsh/random/tree/master/0872-leaf-similar-trees) |
+| [0951-flip-equivalent-binary-trees](https://github.com/srivastavautkarsh/random/tree/master/0951-flip-equivalent-binary-trees) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/srivastavautkarsh/random/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0226-invert-binary-tree](https://github.com/srivastavautkarsh/random/tree/master/0226-invert-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/srivastavautkarsh/random/tree/master/0872-leaf-similar-trees) |
+| [0951-flip-equivalent-binary-trees](https://github.com/srivastavautkarsh/random/tree/master/0951-flip-equivalent-binary-trees) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/srivastavautkarsh/random/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Breadth-First Search
 |  |
@@ -122,5 +124,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0226-invert-binary-tree](https://github.com/srivastavautkarsh/random/tree/master/0226-invert-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/srivastavautkarsh/random/tree/master/0872-leaf-similar-trees) |
+| [0951-flip-equivalent-binary-trees](https://github.com/srivastavautkarsh/random/tree/master/0951-flip-equivalent-binary-trees) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/srivastavautkarsh/random/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 <!---LeetCode Topics End-->
