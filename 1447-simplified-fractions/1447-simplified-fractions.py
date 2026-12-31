@@ -10,7 +10,7 @@ class Solution:
                 gcd = self.getGCD(nr, dr)
                 if gcd == 1:
                     ans.append(f"{nr}/{dr}")
-        return list(ans)
+        return ans
 
     def getGCD(self, nr: int, dr: int):
         if dr == 0 or nr == 0:
