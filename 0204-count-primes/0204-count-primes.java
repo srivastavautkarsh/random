@@ -8,11 +8,11 @@ class Solution {
         if (n<=9) return 4;
         ans=4;
         for(int num=9;num<n;num+=2){
-            int sqrt=(int)Math.sqrt(num);
-            for(div=3;div<=sqrt;div+=2){
+            //int sqrt=(int)Math.sqrt(num);
+            for(div=3;div*div<=num;div+=2){
                 if(num%div==0) break;
             }
-            if(div==sqrt+2 || div==sqrt+1) ans++;
+            if(div*div>num) ans++;
            // System.out.println(div+","+ans);
         }
         return ans;
