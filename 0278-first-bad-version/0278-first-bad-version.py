@@ -11,11 +11,13 @@ class Solution:
         return self.binarySearchVersion(1, n)
 
     def binarySearchVersion(self, l: int, r: int) -> int:
-        if l == r or l + 1 == r:
+        if l == r:
+            return l
+        if l + 1 == r:
             return l if isBadVersion(l) else r
         mid = l + (r - l) // 2
         return (
             self.binarySearchVersion(l, mid)
             if isBadVersion(mid)
-            else self.binarySearchVersion(mid+1, r)
+            else self.binarySearchVersion(mid + 1, r)
         )
